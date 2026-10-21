@@ -16,30 +16,9 @@ Esta Wiki reúne a documentação, o contexto e a repercussão do projeto iGov-J
 
 ---
 
-## Sumário
-
-1. [Sobre o projeto](Sobre-o-projeto): objetivo, contexto e justificativa
-2. [Dimensões de análise](Dimensões-de-análise): o que o índice mede e por quê
-3. [Metodologia](Metodologia): construção, ponderação e cálculo do índice
-4. [Dados e fontes](Dados-e-fontes): origem, período e tratamento dos dados
-5. [Como usar o painel](Como-usar-o-painel): navegação e leitura dos resultados
-6. [Como contribuir](Como-contribuir): sugestões, correções e registro de problemas
-7. [Na mídia](Na-mídia): cobertura da imprensa e divulgação nas redes sociais
-
----
-
 ## Apresentação
 
 O iGov-Jus propõe um índice para avaliar a governança do Poder Judiciário a partir de múltiplas dimensões, e não apenas de indicadores tradicionais de produtividade.
-
----
-
-## Roteiro de leitura
-
-- **Resultados:** consulte o [Painel iGov-Jus](https://marcelojustus.github.io/painel.iGov-Jus/).
-- **Método:** leia a página de [Metodologia](Metodologia).
-- **Repercussão:** veja a página [Na mídia](Na-mídia).
-- **Colaboração:** consulte [Como contribuir](Como-contribuir).
 
 ---
 
