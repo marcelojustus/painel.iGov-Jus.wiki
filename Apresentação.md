@@ -32,8 +32,6 @@ Esta Wiki reúne a documentação, o contexto e a repercussão do projeto iGov-J
 
 O iGov-Jus propõe um índice para avaliar a governança do Poder Judiciário a partir de múltiplas dimensões, e não apenas de indicadores tradicionais de produtividade.
 
-*[Complementar com o problema que o índice busca resolver e o público a que se destina.]*
-
 ---
 
 ## Roteiro de leitura
