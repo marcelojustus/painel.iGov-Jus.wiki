@@ -53,7 +53,7 @@ Encontrou um erro ou tem uma sugestão? Abra uma [issue no repositório](https:/
 
 ## 📄 Como citar
 
-> ✏️ *Inclua aqui a referência sugerida do estudo (autoria, título, instituição/série, ano e link).*
+> ✏️ *JUSTUS, Marcelo; TIMM, Luciano Benetti; GERALDINI, Bernardo; RODRIGUES, Luis Felipe de Souza. Painel iGov-Jus: Índice Amplo de Governança da Justiça (primeira etapa: Justiça Estadual). 2026. Disponível em: https://marcelojustus.github.io/painel.iGov-Jus/. Acesso em: __ de ______ de ____.*
 
 ---
 
